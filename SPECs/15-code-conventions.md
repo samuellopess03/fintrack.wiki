@@ -11,10 +11,10 @@ padrões de TypeScript e convenções de revisão de código.
 
 Os **princípios e padrões de design** (Clean Code, SOLID, Repository,
 Strategy, Unit of Work etc.) que fundamentam essas convenções estão mapeados
-no [Guia de Engenharia](../guides/engineering-principles.md) — este doc
+no [Guia de Engenharia](../blob/main/docs/guides/engineering-principles.md) — este doc
 cobre o *estilo*; o guia cobre o *design*. As regras de orientação entre os
 módulos (que módulo pode importar o quê) são descritas na referência do
-[ESLint Boundaries](../guides/eslint-boundaries.md) e verificadas
+[ESLint Boundaries](../blob/main/docs/guides/eslint-boundaries.md) e verificadas
 automaticamente pelo `npm run lint`.
 
 ---
